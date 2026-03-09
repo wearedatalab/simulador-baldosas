@@ -1,2 +1,5 @@
 .env
 node_modules/
+leads.json
+.vercel/
+.claude/
